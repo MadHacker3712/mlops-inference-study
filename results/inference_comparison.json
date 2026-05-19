@@ -1,0 +1,18 @@
+[
+  {
+    "setup": "Setup 1 \u2014 Baseline (fp32, batch=1)",
+    "avg_latency_ms": 5418.08,
+    "throughput_prompts_per_sec": 0.185,
+    "peak_memory_mb": 770.0,
+    "batch_size": 1,
+    "quantized": false
+  },
+  {
+    "setup": "Setup 2 \u2014 int8 quantized + batch=4",
+    "avg_latency_ms": 1276.88,
+    "throughput_prompts_per_sec": 0.783,
+    "peak_memory_mb": 1325.7,
+    "batch_size": 4,
+    "quantized": true
+  }
+]
